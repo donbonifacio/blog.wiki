@@ -1,1 +1,2 @@
+# PT
 O processo de entrevista é simples: eu crio um issue no Github e adiciono uma pergunta num comentário. Tu respondes noutro comentário, e por aí fora até estar concluída. Depois eu monto tudo e ainda dá para ver um review final. Normalmente costumam demorar-me 1-2 meses, e são feitas nas calmas.
